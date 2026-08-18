@@ -4,6 +4,8 @@
 
 ### Accessible Retail & Commerce Assistant
 
+**Technology made for the everyday store.**
+
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)](#)
 [![Language](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)](#)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square\&logo=jetpackcompose\&logoColor=white)](#)
@@ -11,8 +13,6 @@
 [![Architecture](https://img.shields.io/badge/Architecture-MVVM-0B7285?style=flat-square)](#)
 [![Barcode](https://img.shields.io/badge/Scanner-ML%20Kit-4285F4?style=flat-square\&logo=google\&logoColor=white)](#)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square)](#license)
-
-**Offline-first inventory and point-of-sale application for Android.**
 
 </div>
 
@@ -751,7 +751,7 @@ Developed and maintained by the **ARCA Project Contributors and Co-Founders**.
 ### arca-mobile
 Accessible Retail & Commerce Assistant
 
-@2026 - Keeping business simple, keeping businesses moving.
+@2026 - Technology made for the everyday store.
 
 
 </div>
