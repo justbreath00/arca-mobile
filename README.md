@@ -10,7 +10,7 @@
 [![Database](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)](#)
 [![Architecture](https://img.shields.io/badge/Architecture-MVVM-0B7285?style=flat-square)](#)
 [![Barcode](https://img.shields.io/badge/Scanner-ML%20Kit-4285F4?style=flat-square\&logo=google\&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square)](#license)
 
 **Offline-first inventory and point-of-sale application for Android.**
 
