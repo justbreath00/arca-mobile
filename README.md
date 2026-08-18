@@ -595,8 +595,6 @@ Both modes should retain the same ARCA blue identity.
 
 # Technology Stack
 
-<div align="center">
-
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square\&logo=jetpackcompose\&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-003B57?style=flat-square)
@@ -614,7 +612,6 @@ Both modes should retain the same ARCA blue identity.
 | Google ML Kit   | Barcode scanning         |
 | MVVM            | Application architecture |
 
- </div>
 ---
 
 # V1 — Initial Release
