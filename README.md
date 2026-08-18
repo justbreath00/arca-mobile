@@ -2,7 +2,7 @@
 
 # ARCA
 
-### Inventory & Point-of-Sale
+### Accessible Retail & Commerce Assistant
 
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)](#)
 [![Language](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)](#)
@@ -743,21 +743,15 @@ Developed and maintained by the **ARCA Project Contributors and Co-Founders**.
 | **[Contributor Name]**       | Co-Founder · [Role]                               |
 | **[Contributor Name]**       | Contributor · [Role]                              |
 
-<div align="center">
-
-**ARCA — Inventory & Point-of-Sale**
-
-</div>
-
 
 ---
 
 <div align="center">
 
-### ARCA
+### arca-mobile
+Accessible Retail & Commerce Assistant
 
-**Scan. Sell. Track.**
+@2026 - Keeping business simple, keeping businesses moving.
 
-**Everything stays local.**
 
 </div>
