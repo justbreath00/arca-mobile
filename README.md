@@ -603,7 +603,7 @@ Both modes should retain the same ARCA blue identity.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)
 ![ML Kit](https://img.shields.io/badge/Google%20ML%20Kit-4285F4?style=flat-square\&logo=google\&logoColor=white)
 
-</div>
+
 
 | Technology      | Purpose                  |
 | --------------- | ------------------------ |
@@ -614,6 +614,7 @@ Both modes should retain the same ARCA blue identity.
 | Google ML Kit   | Barcode scanning         |
 | MVVM            | Application architecture |
 
+ </div>
 ---
 
 # V1 — Initial Release
