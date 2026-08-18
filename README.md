@@ -22,6 +22,8 @@
 
 **ARCA** is an offline-first inventory and point-of-sale application designed for small businesses such as sari-sari stores.
 
+The name ARCA is short for Archive, reflecting the idea of storing, organizing, and keeping important business records such as products, inventory, sales, and receipts in one place.
+
 The mobile version of ARCA focuses on making everyday store operations fast and simple.
 
 Users can manage products, scan barcodes, create sales, update inventory, generate e-receipts, and view sales records without requiring an internet connection.
