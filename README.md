@@ -743,7 +743,6 @@ Developed and maintained by the **ARCA Project Contributors and Co-Founders**.
 | **[Contributor Name]**       | Co-Founder · [Role]                               |
 | **[Contributor Name]**       | Contributor · [Role]                              |
 
-
 ---
 
 <div align="center">
