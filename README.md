@@ -1,5 +1,6 @@
 <div align="center">
 
+
 # ARCA
 
 ### Accessible Retail & Commerce Assistant
